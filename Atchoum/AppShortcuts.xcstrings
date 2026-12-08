@@ -1,0 +1,67 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "Ajouter des symptômes à ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Add symptoms to ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Niveau de pollen ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "${applicationName} pollen level"
+            ]
+          }
+        }
+      }
+    },
+    "Noter mes symptômes dans ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Log my symptoms in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Pollen du jour dans ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "Today's pollen in ${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Quel est le niveau de pollen dans ${applicationName}": {
+      "localizations": {
+        "en": {
+          "stringSet": {
+            "state": "translated",
+            "values": [
+              "What's the pollen level in ${applicationName}",
+              "Pollen level in ${applicationName}"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

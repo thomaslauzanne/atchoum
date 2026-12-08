@@ -1,0 +1,1821 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "%@ : niveau %lld/5 aujourd'hui. Pensez à votre traitement avant de sortir.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@: level %2$lld/5 today. Take your treatment before heading out."
+          }
+        }
+      }
+    },
+    "%@ dominant · %lld grains/m³": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostly %1$@ · %2$lld grains/m³"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "shouldTranslate": false
+    },
+    "%@ · %lld/5": {
+      "shouldTranslate": false
+    },
+    "%@, %@": {
+      "shouldTranslate": false
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld grains/m³": {
+      "shouldTranslate": false
+    },
+    "%lld grains/m³ aujourd'hui": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld grains/m³ today"
+          }
+        }
+      }
+    },
+    "%lld · %@": {
+      "shouldTranslate": false
+    },
+    "%lld/%lld": {
+      "shouldTranslate": false
+    },
+    "%lld/5 · %@": {
+      "shouldTranslate": false
+    },
+    "%lld°": {
+      "shouldTranslate": false
+    },
+    "/5": {
+      "shouldTranslate": false
+    },
+    "Air quasiment sans pollen, profitez-en.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Almost no pollen in the air, enjoy it."
+          }
+        }
+      }
+    },
+    "Ajouter une note…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a note…"
+          }
+        }
+      }
+    },
+    "Alerte du matin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning alert"
+          }
+        }
+      }
+    },
+    "Alertes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alerts"
+          }
+        }
+      }
+    },
+    "Alertes du matin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning alerts"
+          }
+        }
+      }
+    },
+    "Allergies suivies : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracked allergies: %@"
+          }
+        }
+      }
+    },
+    "Ambroisie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ragweed"
+          }
+        }
+      }
+    },
+    "Antihistaminique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antihistamine"
+          }
+        }
+      }
+    },
+    "Août – octobre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "August – October"
+          }
+        }
+      }
+    },
+    "Armoise": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mugwort"
+          }
+        }
+      }
+    },
+    "Atchoum": {
+      "shouldTranslate": false
+    },
+    "Atchoum - Journal des symptômes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atchoum - Symptom journal"
+          }
+        }
+      }
+    },
+    "Atchoum ne remplace pas l'avis d'un médecin ou d'un allergologue.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atchoum is not a substitute for advice from a doctor or allergist."
+          }
+        }
+      }
+    },
+    "Atchoum suivra ces pollens en priorité. Vous pourrez changer d'avis plus tard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atchoum will focus on these pollens. You can change your mind later."
+          }
+        }
+      }
+    },
+    "Atchoum vous prévient le matin si l'un de vos pollens atteint ce niveau.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atchoum alerts you in the morning when one of your pollens reaches this level."
+          }
+        }
+      }
+    },
+    "Aucun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "Aucun pollen allergisant détecté.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No allergenic pollen detected."
+          }
+        }
+      }
+    },
+    "Aucun pollen allergisant à %@ aujourd'hui.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No allergenic pollen in %@ today."
+          }
+        }
+      }
+    },
+    "Aucun symptôme": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No symptoms"
+          }
+        }
+      }
+    },
+    "Auj.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "Aujourd'hui": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "Aulne": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alder"
+          }
+        }
+      }
+    },
+    "Autorisez Atchoum à utiliser votre position, ou choisissez une ville dans la liste.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow Atchoum to use your location, or pick a city from the list."
+          }
+        }
+      }
+    },
+    "Aérez tôt le matin, quand l'air est le moins chargé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Air your home early in the morning, when the air is cleanest."
+          }
+        }
+      }
+    },
+    "Bouleau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Birch"
+          }
+        }
+      }
+    },
+    "Collyre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eye drops"
+          }
+        }
+      }
+    },
+    "Commencer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Started"
+          }
+        }
+      }
+    },
+    "Comment vous sentez-vous ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How are you feeling?"
+          }
+        }
+      }
+    },
+    "Comprenez ce qui déclenche vos allergies.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Understand what triggers your allergies."
+          }
+        }
+      }
+    },
+    "Conseils du jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's tips"
+          }
+        }
+      }
+    },
+    "Continuer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "Cyprès": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cypress"
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        }
+      }
+    },
+    "Date réelle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Real date"
+          }
+        }
+      }
+    },
+    "Des lunettes de soleil limitent le contact du pollen avec vos yeux.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunglasses keep pollen away from your eyes."
+          }
+        }
+      }
+    },
+    "Des niveaux réalistes qui suivent les saisons, utiles pour une démonstration toute l'année.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Realistic levels that follow the seasons, handy for a demo any time of year."
+          }
+        }
+      }
+    },
+    "Donne le niveau de pollen du jour pour les allergies que vous suivez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gives today's pollen level for the allergies you track."
+          }
+        }
+      }
+    },
+    "Données": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
+          }
+        }
+      }
+    },
+    "Données réelles indisponibles : affichage des données simulées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live data unavailable: showing simulated data."
+          }
+        }
+      }
+    },
+    "Données simulées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulated data"
+          }
+        }
+      }
+    },
+    "Données simulées à des fins de démonstration": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulated data for demonstration purposes"
+          }
+        }
+      }
+    },
+    "Début d'été (graminées)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Early summer (grass)"
+          }
+        }
+      }
+    },
+    "Démo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demo"
+          }
+        }
+      }
+    },
+    "En baisse demain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falling tomorrow"
+          }
+        }
+      }
+    },
+    "En hausse demain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rising tomorrow"
+          }
+        }
+      }
+    },
+    "Ensoleillé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunny"
+          }
+        }
+      }
+    },
+    "Envoyer une notification test": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send a test notification"
+          }
+        }
+      }
+    },
+    "Exporter en PDF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export as PDF"
+          }
+        }
+      }
+    },
+    "Faible": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Low"
+          }
+        }
+      }
+    },
+    "Fin d'hiver (cyprès)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Late winter (cypress)"
+          }
+        }
+      }
+    },
+    "Fin d'été (ambroisie)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Late summer (ragweed)"
+          }
+        }
+      }
+    },
+    "Fort": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Severe"
+          }
+        }
+      }
+    },
+    "Forts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Severe"
+          }
+        }
+      }
+    },
+    "Février – avril": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "February – April"
+          }
+        }
+      }
+    },
+    "Gardez les fenêtres fermées en journée, aérez avant 8 h ou après 21 h.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep windows closed during the day; air your home before 8 AM or after 9 PM."
+          }
+        }
+      }
+    },
+    "Gardez les fenêtres fermées en journée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep windows closed during the day."
+          }
+        }
+      }
+    },
+    "Graminées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grass"
+          }
+        }
+      }
+    },
+    "Généré le %@. Ce document ne remplace pas un avis médical.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generated on %@. This document is not a substitute for medical advice."
+          }
+        }
+      }
+    },
+    "Heure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Time"
+          }
+        }
+      }
+    },
+    "Historique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "Inhalateur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inhaler"
+          }
+        }
+      }
+    },
+    "Janvier – mars": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "January – March"
+          }
+        }
+      }
+    },
+    "Jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day"
+          }
+        }
+      }
+    },
+    "Journal": {
+      "shouldTranslate": false
+    },
+    "Journal de symptômes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptom journal"
+          }
+        }
+      }
+    },
+    "Journal des symptômes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptom journal"
+          }
+        }
+      }
+    },
+    "Journée difficile, limitez les sorties prolongées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tough day: limit long periods outdoors."
+          }
+        }
+      }
+    },
+    "Journée idéale pour une activité en plein air.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A perfect day for outdoor activities."
+          }
+        }
+      }
+    },
+    "Jours avec traitement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Days with treatment"
+          }
+        }
+      }
+    },
+    "Jours notés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Days logged"
+          }
+        }
+      }
+    },
+    "Juillet – septembre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "July – September"
+          }
+        }
+      }
+    },
+    "L'indice du jour correspond au pollen le plus élevé parmi ceux que vous suivez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's index is the highest level among the pollens you track."
+          }
+        }
+      }
+    },
+    "La pluie plaque le pollen au sol : aérez juste après l'averse.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain pins pollen to the ground: air your home right after the shower."
+          }
+        }
+      }
+    },
+    "Le niveau de chaque pollen, heure par heure.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every pollen's level, hour by hour."
+          }
+        }
+      }
+    },
+    "Le niveau de pollen de votre ville, d'un coup d'œil.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your city's pollen level at a glance."
+          }
+        }
+      }
+    },
+    "Le pollen, prévu comme la météo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen, forecast like the weather."
+          }
+        }
+      }
+    },
+    "Le vent transporte le pollen loin : protégez vos yeux et votre nez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wind carries pollen far: protect your eyes and nose."
+          }
+        }
+      }
+    },
+    "Les niveaux de pollen sont simulés. Choisissez une saison pour voir l'app en pleine période allergique.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen levels are simulated. Pick a season to see the app in the middle of allergy season."
+          }
+        }
+      }
+    },
+    "Les personnes sensibles peuvent ressentir des symptômes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sensitive people may notice symptoms."
+          }
+        }
+      }
+    },
+    "Lien avec le pollen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link with pollen"
+          }
+        }
+      }
+    },
+    "Lieu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location"
+          }
+        }
+      }
+    },
+    "Léger": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mild"
+          }
+        }
+      }
+    },
+    "Ma position": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My location"
+          }
+        }
+      }
+    },
+    "Ma ville": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My city"
+          }
+        }
+      }
+    },
+    "Mai – juillet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May – July"
+          }
+        }
+      }
+    },
+    "Mai – juin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May – June"
+          }
+        }
+      }
+    },
+    "Maint.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Now"
+          }
+        }
+      }
+    },
+    "Mars – mai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "March – May"
+          }
+        }
+      }
+    },
+    "Mes allergies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My allergies"
+          }
+        }
+      }
+    },
+    "Modifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "Modéré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moderate"
+          }
+        }
+      }
+    },
+    "Mois précédent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous month"
+          }
+        }
+      }
+    },
+    "Mois suivant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next month"
+          }
+        }
+      }
+    },
+    "Moyen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moderate"
+          }
+        }
+      }
+    },
+    "Médicaments pris": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medication taken"
+          }
+        }
+      }
+    },
+    "Nez": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nose"
+          }
+        }
+      }
+    },
+    "Niveau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Level"
+          }
+        }
+      }
+    },
+    "Niveau de pollen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen level"
+          }
+        }
+      }
+    },
+    "Niveau stable dans les prochaines heures.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steady level over the next few hours."
+          }
+        }
+      }
+    },
+    "Niveaux de pollen simulés (démonstration).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulated pollen levels (demo)."
+          }
+        }
+      }
+    },
+    "Note": {
+      "shouldTranslate": false
+    },
+    "Noter mes symptômes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log my symptoms"
+          }
+        }
+      }
+    },
+    "Notez vos symptômes en quelques secondes pour voir leur lien avec le pollen.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log your symptoms in seconds to see how they relate to pollen."
+          }
+        }
+      }
+    },
+    "Notez vos symptômes quelques jours pour voir apparaître le lien avec le pollen.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log your symptoms for a few days to see how they relate to pollen."
+          }
+        }
+      }
+    },
+    "Notification envoyée dans 5 s": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notification arriving in 5 s"
+          }
+        }
+      }
+    },
+    "Nuageux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cloudy"
+          }
+        }
+      }
+    },
+    "Nul": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Olivier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olive"
+          }
+        }
+      }
+    },
+    "Open-Meteo (réelles)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open-Meteo (live)"
+          }
+        }
+      }
+    },
+    "Ouvre le journal sur la saisie des symptômes du jour.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the journal on today's symptom form."
+          }
+        }
+      }
+    },
+    "Ouvrir les Réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        }
+      }
+    },
+    "Pas de lien net entre vos symptômes et le pollen pour l'instant (corrélation %@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No clear link between your symptoms and pollen yet (correlation %@)."
+          }
+        }
+      }
+    },
+    "Peu de pollen, la plupart des allergiques sont tranquilles.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Little pollen: most people with allergies will be fine."
+          }
+        }
+      }
+    },
+    "Pic attendu vers %@, niveau %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peak expected around %1$@, %2$@ level."
+          }
+        }
+      }
+    },
+    "Pluie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rain"
+          }
+        }
+      }
+    },
+    "Pollen": {
+      "shouldTranslate": false
+    },
+    "Pollen %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen: %@"
+          }
+        }
+      }
+    },
+    "Pollen %@ à %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen alert in %2$@: %1$@"
+          }
+        }
+      }
+    },
+    "Pollen : Copernicus (CAMS) via Open-Meteo.com": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen: Copernicus (CAMS) via Open-Meteo.com"
+          }
+        }
+      }
+    },
+    "Pollen : Copernicus (CAMS) via Open-Meteo.com.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pollen: Copernicus (CAMS) via Open-Meteo.com."
+          }
+        }
+      }
+    },
+    "Pollen du jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's pollen"
+          }
+        }
+      }
+    },
+    "Position actuelle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current location"
+          }
+        }
+      }
+    },
+    "Position indisponible": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Location unavailable"
+          }
+        }
+      }
+    },
+    "Prenez votre traitement dès le matin, avant les premiers symptômes.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take your treatment in the morning, before symptoms start."
+          }
+        }
+      }
+    },
+    "Printemps (bouleau)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spring (birch)"
+          }
+        }
+      }
+    },
+    "Prochains jours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coming days"
+          }
+        }
+      }
+    },
+    "Profitez-en pour aérer largement votre logement.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A good time to air out your home."
+          }
+        }
+      }
+    },
+    "Prévenu avant de sortir, les jours qui comptent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A heads-up before you go out, on the days that matter."
+          }
+        }
+      }
+    },
+    "Prévisions européennes du service Copernicus (CAMS) sur 4 jours, fournies gratuitement par Open-Meteo. Le cyprès n'y figure pas.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4-day European forecasts from the Copernicus service (CAMS), provided free of charge by Open-Meteo. Cypress is not included."
+          }
+        }
+      }
+    },
+    "Prévisions horaires": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hourly forecast"
+          }
+        }
+      }
+    },
+    "Prévisions sur %lld jours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-day forecast"
+          }
+        }
+      }
+    },
+    "Prévisions sur 7 jours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7-day forecast"
+          }
+        }
+      }
+    },
+    "Recherche de votre position…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finding your location…"
+          }
+        }
+      }
+    },
+    "Remplacer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace"
+          }
+        }
+      }
+    },
+    "Remplacer le journal par des données de démo ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace the journal with demo data?"
+          }
+        }
+      }
+    },
+    "Resp.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breath."
+          }
+        }
+      }
+    },
+    "Respiration": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breathing"
+          }
+        }
+      }
+    },
+    "Revoir l'introduction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the introduction again"
+          }
+        }
+      }
+    },
+    "Rincez-vous les cheveux le soir pour ne pas emporter le pollen au lit.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rinse your hair in the evening so you don't take pollen to bed."
+          }
+        }
+      }
+    },
+    "Réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Régénérer le journal de démo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regenerate the demo journal"
+          }
+        }
+      }
+    },
+    "Saison": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Season"
+          }
+        }
+      }
+    },
+    "Saison simulée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulated season"
+          }
+        }
+      }
+    },
+    "Score moyen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Average score"
+          }
+        }
+      }
+    },
+    "Source": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        }
+      }
+    },
+    "Soyez prévenu à temps": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get warned in time"
+          }
+        }
+      }
+    },
+    "Spray nasal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nasal spray"
+          }
+        }
+      }
+    },
+    "Stable demain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steady tomorrow"
+          }
+        }
+      }
+    },
+    "Supprimer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Supprimer cette entrée ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this entry?"
+          }
+        }
+      }
+    },
+    "Supprimer l'entrée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Entry"
+          }
+        }
+      }
+    },
+    "Symptômes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptoms"
+          }
+        }
+      }
+    },
+    "Symptômes (barres) et niveau de pollen (courbe), sur 5": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptoms (bars) and pollen level (line), out of 5"
+          }
+        }
+      }
+    },
+    "Symptômes et pollen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptoms and pollen"
+          }
+        }
+      }
+    },
+    "Symptômes notés de 0 (aucun) à 3 (fort). %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptoms rated from 0 (none) to 3 (severe). %@"
+          }
+        }
+      }
+    },
+    "Symptômes probables, pensez à votre traitement.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Symptoms likely: remember your treatment."
+          }
+        }
+      }
+    },
+    "Série": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Series"
+          }
+        }
+      }
+    },
+    "Traitement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treatment"
+          }
+        }
+      }
+    },
+    "Très faible": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Very low"
+          }
+        }
+      }
+    },
+    "Très élevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Very high"
+          }
+        }
+      }
+    },
+    "Une notification le matin, uniquement les jours où vos pollens dépassent votre seuil.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One morning notification, only on days when your pollens go over your threshold."
+          }
+        }
+      }
+    },
+    "Venteux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windy"
+          }
+        }
+      }
+    },
+    "Version": {
+      "shouldTranslate": false
+    },
+    "Ville": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "City"
+          }
+        }
+      }
+    },
+    "Vos entrées actuelles seront supprimées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your current entries will be deleted."
+          }
+        }
+      }
+    },
+    "Vos symptômes semblent liés au pollen (corrélation %@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your symptoms seem linked to pollen (correlation %@)."
+          }
+        }
+      }
+    },
+    "Vos symptômes suivent de près le niveau de pollen (corrélation %@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your symptoms closely follow the pollen level (correlation %@)."
+          }
+        }
+      }
+    },
+    "Votre ville": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your city"
+          }
+        }
+      }
+    },
+    "Vous pouvez faire sécher votre linge dehors sans crainte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can dry your laundry outside without worry."
+          }
+        }
+      }
+    },
+    "Yeux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eyes"
+          }
+        }
+      }
+    },
+    "À %@, le pollen est %@ aujourd'hui, %lld sur 5, surtout %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In %1$@, pollen is %2$@ today, %3$lld out of 5, mostly %4$@."
+          }
+        }
+      }
+    },
+    "À partir du niveau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From level"
+          }
+        }
+      }
+    },
+    "À quoi êtes-vous allergique ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What are you allergic to?"
+          }
+        }
+      }
+    },
+    "Éclaircies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partly cloudy"
+          }
+        }
+      }
+    },
+    "Élevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High"
+          }
+        }
+      }
+    },
+    "Étern.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sneez."
+          }
+        }
+      }
+    },
+    "Éternuements": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sneezing"
+          }
+        }
+      }
+    },
+    "Évitez de faire sécher le linge dehors aujourd'hui.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avoid drying laundry outside today."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

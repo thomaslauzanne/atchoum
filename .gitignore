@@ -1,0 +1,5 @@
+build/
+*.xcodeproj/
+.DS_Store
+# Full-quality demo video (39 MB): the 960x540 web version is tracked instead.
+Portfolio/atchoum-demo.mp4
