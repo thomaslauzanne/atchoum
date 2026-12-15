@@ -2,8 +2,7 @@
 
 > **État au 22 octobre 2026 :** V1 terminée, plus cinq ajouts « hors V1 » : données réelles Open-Meteo, export PDF du journal,
 > « Ma position », Siri et Raccourcis, tests (22). Voir le README pour le détail.
-> Non vérifié à l'écran : widget de l'écran verrouillé, réponse vocale de Siri, affichage sur un iPhone classique
-> (seul un simulateur « iPhone Duo » était disponible).
+> Vérifié sur simulateur iPhone 18 Pro (iOS 27). Non vérifié à l'écran : widget de l'écran verrouillé et réponse vocale de Siri.
 
 App iOS pour les personnes allergiques au pollen. Projet portfolio : on soigne d'abord le design.
 

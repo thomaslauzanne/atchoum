@@ -3,6 +3,17 @@
 App iOS pour les personnes allergiques au pollen, au design inspiré de l'app Météo d'iOS 26 (Liquid Glass).
 SwiftUI, Swift 6, iOS 26+, sans dépendance externe. Français et anglais.
 
+![Les écrans d'Atchoum : onboarding, Aujourd'hui à Paris, Marseille et Lyon, journal, réglages, version anglaise, saisie des symptômes et données réelles](Portfolio/atchoum-planche.png)
+
+## Démo
+
+<a href="Portfolio/atchoum-demo-web.mp4">
+  <img src="Portfolio/atchoum-demo-poster.png" alt="Lire la vidéo de démo d'Atchoum (49 s)" width="300">
+</a>
+
+[▶ Voir la vidéo de démo (49 s)](Portfolio/atchoum-demo-web.mp4) : l'écran Aujourd'hui, la fiche d'un pollen,
+puis le journal et son calendrier.
+
 ## Lancer le projet
 
 Prérequis : Xcode 26 ou plus récent, et [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew install xcodegen`).
